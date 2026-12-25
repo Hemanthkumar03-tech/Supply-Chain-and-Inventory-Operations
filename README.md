@@ -1,1 +1,1 @@
-# -Supply-Chain-Inventory-Operations
+# Supply-Chain-Inventory-Operations
